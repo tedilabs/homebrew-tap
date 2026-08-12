@@ -5,21 +5,21 @@
 class Tfvault < Formula
   desc "Universal Terraform credentials helper with pluggable secret backends"
   homepage "https://github.com/tedilabs/tfvault"
-  version "0.5.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tedilabs/tfvault/releases/download/v0.5.0/tfvault_0.5.0_darwin_amd64.tar.gz"
-      sha256 "61066de7e02e2178bfcf00fe0925607e35381e5d292047c2eaa6861bdd3ee86f"
+      url "https://github.com/tedilabs/tfvault/releases/download/v0.6.0/tfvault_0.6.0_darwin_amd64.tar.gz"
+      sha256 "26a97480f62166042b757ec0fd2a4998ccecb1b5802d04921446d657ed33d67e"
 
       define_method(:install) do
         bin.install "tfvault"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tedilabs/tfvault/releases/download/v0.5.0/tfvault_0.5.0_darwin_arm64.tar.gz"
-      sha256 "0e46ee2985c9c1a188abd198d4dc2e88ff17943825fa7cd8b72a57e55a9e27ab"
+      url "https://github.com/tedilabs/tfvault/releases/download/v0.6.0/tfvault_0.6.0_darwin_arm64.tar.gz"
+      sha256 "c48a3c53585075d69ed6b980f8ed21873108858a35f0f0a02a92305febfec695"
 
       define_method(:install) do
         bin.install "tfvault"
@@ -29,15 +29,15 @@ class Tfvault < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tedilabs/tfvault/releases/download/v0.5.0/tfvault_0.5.0_linux_amd64.tar.gz"
-      sha256 "1a9ffea6fd71d11662176879cdc6dd6bae04b19f301274a437d9c367f8f56978"
+      url "https://github.com/tedilabs/tfvault/releases/download/v0.6.0/tfvault_0.6.0_linux_amd64.tar.gz"
+      sha256 "b3bb36c3906b0e0f7159784f938ff3e4a7d61c5c99c51caf0b3405337be2e043"
       define_method(:install) do
         bin.install "tfvault"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tedilabs/tfvault/releases/download/v0.5.0/tfvault_0.5.0_linux_arm64.tar.gz"
-      sha256 "062357038c54c1028dda79833997a24d6e024e554fb4ca8072b051522a07f1e4"
+      url "https://github.com/tedilabs/tfvault/releases/download/v0.6.0/tfvault_0.6.0_linux_arm64.tar.gz"
+      sha256 "4f231e8225e5c2d950ae3b6a929c1fa9285045aa90fdfc32e8ec7f22e0fec61a"
       define_method(:install) do
         bin.install "tfvault"
       end
