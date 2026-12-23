@@ -5,20 +5,20 @@
 class Terrafin < Formula
   desc "Terminal UI for managing Terraform runs across projects and workspaces"
   homepage "https://github.com/tedilabs/terrafin"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tedilabs/terrafin/releases/download/v0.1.0/terrafin_0.1.0_darwin_amd64.tar.gz"
-      sha256 "7314fc1ebe457f4cdcb6c7cac56718405b611b5952814aa64aa7c13bdd7419fa"
+      url "https://github.com/tedilabs/terrafin/releases/download/v0.2.0/terrafin_0.2.0_darwin_amd64.tar.gz"
+      sha256 "6baf7fea1e12b1b3da83c6181b060da3279dc3168d1eb06b052e75aaded6cb6e"
 
       define_method(:install) do
         bin.install "terrafin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tedilabs/terrafin/releases/download/v0.1.0/terrafin_0.1.0_darwin_arm64.tar.gz"
-      sha256 "3ad4aa7a19f2f2b593e720e3528dd924a2d2d7ff4abac285ee98a710a0cab12a"
+      url "https://github.com/tedilabs/terrafin/releases/download/v0.2.0/terrafin_0.2.0_darwin_arm64.tar.gz"
+      sha256 "1a8e9b1ee1c528a0d514bcf068a5364595f9f25cae8c6fa41cd59f799756569e"
 
       define_method(:install) do
         bin.install "terrafin"
@@ -28,15 +28,15 @@ class Terrafin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tedilabs/terrafin/releases/download/v0.1.0/terrafin_0.1.0_linux_amd64.tar.gz"
-      sha256 "ad84c03517952ab8cef9efa3c0e2a9a7029c104a49d713c3fce795d6ad63e9df"
+      url "https://github.com/tedilabs/terrafin/releases/download/v0.2.0/terrafin_0.2.0_linux_amd64.tar.gz"
+      sha256 "3fd98c64f347363fbf867925841f79c6857d83e1e7dcfaa615a389afac81c035"
       define_method(:install) do
         bin.install "terrafin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tedilabs/terrafin/releases/download/v0.1.0/terrafin_0.1.0_linux_arm64.tar.gz"
-      sha256 "db8792312a598b1297f26cf48422054a06a782904f7338966a0e850771aae782"
+      url "https://github.com/tedilabs/terrafin/releases/download/v0.2.0/terrafin_0.2.0_linux_arm64.tar.gz"
+      sha256 "c97e510dd4e8cd4e96a5459c7a307605c7f69c67798161d50ea612c7a344f538"
       define_method(:install) do
         bin.install "terrafin"
       end
